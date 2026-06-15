@@ -1,0 +1,19 @@
+# Virtual Environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Trained model files
+*.pkl
+models/*.pkl
+
+# Large Excel files
+data/*.xlsx
+
+# VS Code settings
+.vscode/
